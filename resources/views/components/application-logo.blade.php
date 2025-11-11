@@ -1,0 +1,1 @@
+<img src="{{asset('storage/logo.png')}}" alt="sing up image"  style='max-height:60px;max-width:80px;' class='mt-2 ' >  

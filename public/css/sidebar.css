@@ -1,0 +1,18 @@
+ /* Sidebar par défaut en responsive (mobile) */
+@media (max-width: 991px) { /* LG et en dessous */
+    #sidebar {
+        width: 250px; /* largeur normale */
+        transform: translateX(-90%); /* cachée à 90%, donc 10% visible */
+        transition: transform 0.3s ease;
+        position: fixed; /* overlay sur le contenu */
+        z-index: 999;
+    }
+
+    #sidebar.active {
+        transform: translateX(0); /* affichage complet */
+    }
+
+    body.sidebar-active {
+        overflow: hidden; /* empêche le scroll derrière */
+    }
+}
